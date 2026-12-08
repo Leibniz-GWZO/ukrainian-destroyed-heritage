@@ -34,5 +34,6 @@
 {% if layout.item-meta %}{% include head/item-meta.html %}{% else %}{% include head/page-meta.html %}{% endif %}
 {% include head/analytics.html %}
 {%- endif -%}
+{% if site.canonical-url and page.url != '/404.html' %}<link rel="canonical" href="{{ site.canonical-url }}{{ page.url }}" />{% endif %}
 {% if site.noindex == true or page.noindex == true or layout.noindex == true %}<meta name="robots" content="noindex" />{% endif %}
 <!-- Last build date: {{ site.time | date: "%Y-%m-%d" }} -->

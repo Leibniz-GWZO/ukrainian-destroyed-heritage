@@ -11,6 +11,9 @@
 url: 'https://ukrainian-destroyed-heritage.leibniz-gwzo.de'
 # path to location on the domain if necessary e.g. /digital/hjccc
 baseurl: ''
+# canonical domain: this is the archived first edition; every page declares the
+# matching page of the expanded edition as canonical (same paths / object IDs)
+canonical-url: 'https://ukraines-heritage-attacked.leibniz-gwzo.de'
 # location of code, the full url to your github repository
 source-code: http://github.com/Leibniz-GWZO/ukrainian-destroyed-heritage
 
